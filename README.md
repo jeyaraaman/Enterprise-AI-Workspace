@@ -12,7 +12,22 @@ An AI-powered workspace designed to bring document intelligence, retrieval-augme
 
 Enterprise AI Workspace combines a modern web interface with a Python backend and a PostgreSQL database to support document-based interactions and AI-assisted workflows.
 
+## Screenshots
 
+### AI Assistant
+The central workspace for AI-powered conversations, document analysis, knowledge retrieval, and web research.
+
+![AI Assistant](docs/screenshots/ai-assistant.png)
+
+### Knowledge Base
+Upload and manage enterprise documents to build a searchable knowledge base with semantic retrieval.
+
+![Knowledge Base](docs/screenshots/knowledge-base.png)
+
+### Authentication
+Secure login interface for accessing the enterprise workspace.
+
+![Login](docs/screenshots/login.png)
 
 \## Technology Stack
 
